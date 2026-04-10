@@ -8,7 +8,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: '¿Cuál es el tema central de la primera epístola a Timoteo?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/church/800/600',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/P46.jpg/500px-P46.jpg',
     options: [
       { text: 'La justificación por la fe', isCorrect: false },
       { text: 'Cómo conducir el ministerio de la iglesia local', isCorrect: true },
@@ -21,7 +21,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: '¿Cuántas veces se usa el título "Salvador" en las epístolas pastorales?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/cross/800/600',
+    imageUrl: 'https://creationwiki.org/pool/images/1/13/End_of_2_Peter_and_Beginning_of_1_John_in_Alexandrinus.JPG',
     options: [
       { text: '5 veces', isCorrect: false },
       { text: '7 veces', isCorrect: false },
@@ -34,7 +34,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: '¿Qué significa la palabra griega "pistos", usada frecuentemente por Pablo?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/faithful/800/600',
+    imageUrl: 'https://www.bibleodyssey.org/wp-content/uploads/2022/06/word-study-pistis-3.png',
     options: [
       { text: 'Fiel', isCorrect: true },
       { text: 'Esperanza', isCorrect: false },
@@ -47,7 +47,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: '¿Cuál era el origen nacional de los padres de Timoteo?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/family/800/600',
+    imageUrl: 'https://images.milenio.com/PeMSF5tcsSM-KLGLzYcpdCPNqVs=/345x0/uploads/media/2018/06/15/la-fiesta-del-dia-del.jpg',
     options: [
       { text: 'Ambos eran judíos', isCorrect: false },
       { text: 'Ambos eran griegos', isCorrect: false },
@@ -60,7 +60,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: '¿En qué ciudad pastoreaba Timoteo cuando Pablo le escribió su primera carta?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/city/800/600',
+    imageUrl: 'https://www.insm.es/blognoticias/wp-content/uploads/2022/04/sin-preguntas.jpeg',
     options: [
       { text: 'Roma', isCorrect: false },
       { text: 'Éfeso', isCorrect: true },
@@ -73,7 +73,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: '¿Cómo caracterizó Pablo las falsas enseñanzas que Timoteo debía enfrentar?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/book/800/600',
+    imageUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlYRf1V4M0pa9q2hM2zCnd6_NUebWmFrS-iA&s',
     options: [
       { text: 'Filosofías humanas', isCorrect: false },
       { text: 'Fábulas y genealogías interminables', isCorrect: true },
@@ -86,7 +86,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: '¿Qué significa literalmente la palabra "conciencia"?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/mind/800/600',
+    imageUrl: 'https://www.javiercarril.com/wp-content/uploads/2022/02/Cerebro-hiloB.jpg',
     options: [
       { text: 'Sentir con', isCorrect: false },
       { text: 'Conocer con', isCorrect: true },
@@ -99,7 +99,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: 'Según Pablo, ¿cuál es el uso correcto de la ley antigua?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/law/800/600',
+    imageUrl: 'https://www.insm.es/blognoticias/wp-content/uploads/2022/04/sin-preguntas.jpeg',
     options: [
       { text: 'Salvar a los pecadores', isCorrect: false },
       { text: 'Hacer al hombre perfecto', isCorrect: false },
@@ -125,7 +125,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: '¿Qué significa el prefijo griego "huper" que Pablo usaba para describir la gracia?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/abundance/800/600',
+    imageUrl: 'https://definicion.com/wp-content/uploads/2022/08/descripcion-texto.jpg',
     options: [
       { text: 'Una cantidad pequeña', isCorrect: false },
       { text: 'Una cantidad sobremanera abundante', isCorrect: true },
@@ -139,7 +139,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: '¿Qué términos usa el Nuevo Testamento como sinónimos para el oficio de liderazgo espiritual?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/leader/800/600',
+    imageUrl: 'https://coachingequilibrium.com/wp-content/uploads/2025/04/que-es-el-liderazgo-ejecutivo-y-como-puede-transformar-a-tu-equipo.jpg',
     options: [
       { text: 'Obispo, pastor y anciano', isCorrect: true },
       { text: 'Apóstol, profeta y maestro', isCorrect: false },
@@ -152,7 +152,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: '¿Qué significa literalmente la palabra "neófito", referida a un nuevo creyente?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/plant/800/600',
+    imageUrl: 'https://external-preview.redd.it/gustave-dor%C3%A9-1832-1883-the-neophyte-first-experience-of-the-v0-YwXMXortGA8ecW2u1zedqRwiRZSsxEfnco59KprFhUA.jpg?width=640&crop=smart&auto=webp&s=46d6a6f8b4fe2e17bd61ee821d2cc1f86542632b',
     options: [
       { text: 'Uno que es sabio', isCorrect: false },
       { text: 'Uno que acaba de ser plantado', isCorrect: true },
@@ -165,7 +165,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: '¿Cuál es el significado de la palabra griega "diakonos"?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/servant/800/600',
+    imageUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5QC5YtTYa13OyfOFFunVaFg1-boxOpi1utw&s',
     options: [
       { text: 'Supervisor', isCorrect: false },
       { text: 'Siervo', isCorrect: true },
@@ -178,7 +178,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: '¿Cuál era la edad mínima para que una viuda fuera puesta en la lista oficial de la iglesia?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/old/800/600',
+    imageUrl: 'https://www.insm.es/blognoticias/wp-content/uploads/2022/04/sin-preguntas.jpeg',
     options: [
       { text: '40 años', isCorrect: false },
       { text: '50 años', isCorrect: false },
@@ -191,7 +191,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: 'En el contexto militar usado por Pablo, ¿qué significa la palabra "ocasión"?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/military/800/600',
+    imageUrl: 'https://franquiciashoy.com/img/blog/no-pierdas-areas-de-oportunidad-areas-de-oportunidad.webp',
     options: [
       { text: 'Una oportunidad de viaje', isCorrect: false },
       { text: 'Una base de operaciones', isCorrect: true },
@@ -205,7 +205,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: 'Según el texto, ¿cuál es la diferencia entre "justicia" y "piedad"?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/justice/800/600',
+    imageUrl: 'https://www.lasillavacia.com/wp-content/uploads/2021/04/construccion_del_plan_decenal_de_justicia_entra_en_su_recta_definitiva.jpg',
     options: [
       { text: 'La justicia es la conducta y la piedad es el carácter', isCorrect: false },
       { text: 'La justicia tiene que ver con el carácter y la piedad con la conducta', isCorrect: true },
@@ -218,7 +218,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: '¿Qué significa la palabra "epifanía" (aparición) en el contexto del regreso de Cristo?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/light/800/600',
+    imageUrl: 'https://media.gqitalia.it/photos/5e0f2515f30a0600087d45d1/16:9/w_2560%2Cc_limit/GettyImages-873663646.jpg',
     options: [
       { text: 'Un sueño espiritual', isCorrect: false },
       { text: 'Una gloriosa manifestación', isCorrect: true },
@@ -231,7 +231,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: '¿Quiénes fueron los hombres que se opusieron a Moisés imitando sus milagros?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/magic/800/600',
+    imageUrl: 'https://hermanasfranciscanas.wordpress.com/wp-content/uploads/2018/01/milagros2.jpg?w=672&h=372&crop=1',
     options: [
       { text: 'Coré y Datán', isCorrect: false },
       { text: 'Janes y Jambres', isCorrect: true },
@@ -244,7 +244,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: '¿Qué significa literalmente que toda la Escritura es "inspirada por Dios"?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/bible/800/600',
+    imageUrl: 'https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F37d04149-317c-429d-99dd-f8e944cc81d0_690x504.png',
     options: [
       { text: 'Escrita por ángeles', isCorrect: false },
       { text: 'Respirada o soplada de Dios', isCorrect: true },
@@ -258,7 +258,7 @@ export const quizQuestions: Question[] = [
     type: QuestionType.MULTIPLE_CHOICE,
     questionText: '¿Quién era el esclavo fugitivo por quien Pablo intercedió en su carta a Filemón?',
     points: 5,
-    imageUrl: 'https://picsum.photos/seed/letter/800/600',
+    imageUrl: 'https://www.psania.com/wp-content/uploads/2019/07/Ser-esclavos-VS-ser-libres.webp',
     options: [
       { text: 'Tíquico', isCorrect: false },
       { text: 'Onésimo', isCorrect: true },
